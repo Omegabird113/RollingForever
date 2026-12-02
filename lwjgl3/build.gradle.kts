@@ -25,7 +25,7 @@ import java.util.Locale
 
 plugins {
   application
-  id("io.github.fourlastor.construo") version "2.3.0"
+  id("io.github.fourlastor.construo") version "2.4.0"
   id("org.graalvm.buildtools.native") version "1.1.20" apply false
 }
 
